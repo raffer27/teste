@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veneza Palace Hotel — Hospedagem, Piscina, Academia e Salões de Eventos em Cuiabá/MT</title>
+    <meta name="description" content="Veneza Palace Hotel em Cuiabá: diárias com café da manhã, piscina, academia, Wi-Fi, estacionamento e jantar à la carte. Salões para eventos de 20 a 100 pessoas. Localizado na Av. Coronel Escolástico, 738 - Bandeirantes. Reserve pelo WhatsApp (65) 3317-6000.">
+    <meta name="keywords" content="hotel cuiabá, hospedagem cuiabá, veneza palace hotel cuiabá, salão de eventos cuiabá, quarto cuiabá, hotel com piscina cuiabá, hotel com academia cuiabá, eventos empresariais cuiabá, casamento cuiabá">
+    <meta name="author" content="Veneza Palace Hotel">
+    <meta property="og:title" content="Veneza Palace Hotel — Hospedagem e Eventos em Cuiabá">
+    <meta property="og:description" content="Hotel com piscina, academia, café da manhã incluso e salões para eventos até 100 pessoas. Reserve agora pelo WhatsApp.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=80">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        :root {
+            --primary: #1a2530;
+            --secondary: #f8f9fa;
+            --accent: #d4af37;
+            --text-dark: #212529;
+            --text-light: #6c757d;
+            --success: #28a745;
+            --radius: 16px;
+            --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
+            --shadow: 0 6px 20px rgba(0,0,0,0.08);
+            --shadow-lg: 0 12px 32px rgba(0,0,0,0.12);
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body { font-family: 'Montserrat', sans-serif; line-height: 1.7; color: var(--text-dark); background-color: var(--secondary); overflow-x: hidden; }
+        .container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; color: var(--primary); margin-bottom: 1rem; letter-spacing: -0.5px; }
+        h1 { font-size: 2.8rem; }
+        h2 { font-size: 2.2rem; }
+        h3 { font-size: 1.6rem; }
+        h4 { font-size: 1.3rem; }
+        p { margin-bottom: 1.5rem; font-size: 1rem; }
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
+        a:hover { color: var(--accent); }
+        section { padding: 5rem 0; }
+
+        /* Buttons */
+        .btn { display: inline-block; padding: 1rem 2.2rem; border-radius: var(--radius); font-weight: 600; font-size: 1rem; cursor: pointer; border: none; transition: var(--transition); text-align: center; }
+        .btn-primary { background-color: var(--primary); color: white; }
+        .btn-primary:hover { background-color: #0f161d; transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+        .btn-secondary { background-color: transparent; color: white; border: 2px solid rgba(255,255,255,0.6); }
+        .btn-secondary:hover { background-color: white; color: var(--primary); transform: translateY(-3px); }
+        .btn-outline-accent { background-color: transparent; color: var(--primary); border: 2px solid var(--accent); }
+        .btn-outline-accent:hover { background-color: var(--accent); color: var(--primary); transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+        .btn-whatsapp { background-color: #25D366; color: white; display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; }
+        .btn-whatsapp:hover { background-color: #1ebe5d; color: white; transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+
+        /* Header / Hero */
+        header { background-color: var(--primary); color: white; padding: 6rem 0 5rem; position: relative; overflow: hidden; text-align: center; }
+        header::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat; opacity: 0.14; z-index: 0; }
+        header::after { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 6px; background: var(--accent); }
+        header .container { position: relative; z-index: 1; }
+        .eyebrow { display: inline-block; letter-spacing: 3px; text-transform: uppercase; font-size: 0.8rem; color: var(--accent); font-weight: 600; margin-bottom: 1rem; }
+        header h1 { font-size: 3.2rem; margin-bottom: 1rem; text-shadow: 0 2px 6px rgba(0,0,0,0.3); max-width: 800px; margin-left: auto; margin-right: auto; color: white; }
+        header p { font-size: 1.2rem; opacity: 0.85; max-width: 650px; margin: 0 auto 2.5rem; line-height: 1.6; }
+        .btn-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+
+        /* Features */
+        .features { background-color: white; }
+        .section-head { text-align: center; max-width: 650px; margin: 0 auto 3rem; }
+        .section-head h2 { position: relative; display: inline-block; }
+        .section-head h2::after { content: ''; position: absolute; bottom: -14px; left: 50%; transform: translateX(-50%); width: 70px; height: 3px; background-color: var(--accent); border-radius: 2px; }
+        .section-head p { color: var(--text-light); margin-top: 1.5rem; margin-bottom: 0; }
+
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.8rem; margin-top: 2.5rem; }
+        .feature-card { background-color: var(--secondary); padding: 2.2rem; border-radius: var(--radius); text-align: center; box-shadow: var(--shadow-sm); transition: var(--transition); border-top: 3px solid transparent; }
+        .feature-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-top-color: var(--accent); }
+        .feature-card i { font-size: 2.2rem; color: var(--accent); margin-bottom: 1.2rem; display: block; }
+        .feature-card h3 { font-size: 1.2rem; margin-bottom: 0.6rem; }
+        .feature-card p { color: var(--text-light); font-size: 0.92rem; margin-bottom: 0; }
+
+        /* Pricing tabs (Quartos / Eventos) */
+        .pricing { background-color: var(--secondary); }
+        .tabs { display: flex; justify-content: center; gap: 0.5rem; margin-bottom: 3rem; flex-wrap: wrap; }
+        .tab-btn { padding: 0.9rem 2rem; border-radius: 40px; border: 2px solid var(--primary); background: transparent; color: var(--primary); font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.95rem; cursor: pointer; transition: var(--transition); display: inline-flex; align-items: center; gap: 0.5rem; }
+        .tab-btn.active, .tab-btn:hover { background-color: var(--primary); color: white; }
+        .tab-panel { display: none; }
+        .tab-panel.active { display: block; animation: fadeIn 0.35s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+        .rooms-grid, .events-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.6rem; }
+        .room-card, .event-card { background-color: white; padding: 1.8rem; border-radius: var(--radius); box-shadow: var(--shadow-sm); transition: var(--transition); }
+        .room-card:hover, .event-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+        .room-card h3, .event-card h3 { font-size: 1.25rem; margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.5rem; }
+        .room-card h3 i, .event-card h3 i { color: var(--accent); font-size: 1.1rem; }
+        .room-card p, .event-card p { color: var(--text-light); margin-bottom: 0.8rem; font-size: 0.92rem; }
+        .room-price, .event-price { display: block; font-weight: 700; font-size: 1.4rem; color: var(--primary); margin: 1.2rem 0; padding: 0.9rem; background-color: var(--secondary); border-radius: var(--radius); text-align: center; border: 1px dashed rgba(212, 175, 55, 0.4); }
+        .room-features, .event-features { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.8rem; }
+        .room-features span, .event-features span { background-color: rgba(212, 175, 55, 0.12); color: #8a6d1f; padding: 0.35rem 0.75rem; border-radius: 20px; font-size: 0.8rem; font-weight: 500; }
+
+        /* Restaurant */
+        .restaurant { background-color: white; }
+        .restaurant-wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: center; }
+        .restaurant-info { background-color: var(--secondary); padding: 2.5rem; border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+        .restaurant-info h3 { margin-bottom: 1.5rem; }
+        .restaurant-info ul { list-style: none; display: grid; gap: 0.9rem; }
+        .restaurant-info li { display: flex; align-items: center; gap: 1rem; font-size: 0.95rem; padding: 0.8rem; background-color: white; border-radius: 12px; }
+        .restaurant-info li i { color: var(--accent); width: 22px; text-align: center; flex-shrink: 0; }
+        .restaurant-img { width: 100%; height: 100%; min-height: 320px; border-radius: var(--radius); background: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80') center/cover no-repeat; box-shadow: var(--shadow); }
+
+        /* Testimonials */
+        .testimonials { background-color: var(--secondary); }
+        .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.8rem; }
+        .testimonial-card { background-color: white; padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow-sm); border-left: 4px solid var(--accent); }
+        .testimonial-card p { font-style: italic; color: var(--text-dark); margin-bottom: 1.2rem; font-size: 0.95rem; }
+        .testimonial-card h4 { margin-bottom: 0.2rem; font-size: 1.05rem; }
+        .testimonial-card .role { color: var(--text-light); font-size: 0.85rem; margin: 0; }
+
+        /* Contact */
+        .contact { background-color: white; }
+        .contact-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+        .contact-form { background-color: var(--secondary); padding: 2.5rem; border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+        .form-group { margin-bottom: 1.3rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; font-size: 0.9rem; }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 0.85rem; border: 1px solid #ddd; border-radius: 10px; font-size: 0.95rem; font-family: 'Montserrat', sans-serif; }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--primary); }
+        .form-group textarea { min-height: 100px; resize: vertical; }
+        .form-note { font-size: 0.82rem; color: var(--text-light); text-align: center; margin-top: 1.3rem; font-style: italic; margin-bottom: 0; }
+        .contact-direct { display: flex; flex-direction: column; justify-content: center; gap: 1.2rem; }
+        .contact-direct .item { display: flex; align-items: center; gap: 1rem; padding: 1.2rem; background: var(--secondary); border-radius: var(--radius); }
+        .contact-direct .item i { font-size: 1.3rem; color: var(--accent); width: 28px; text-align: center; }
+        .contact-direct .item strong { display: block; font-size: 0.95rem; }
+        .contact-direct .item span { color: var(--text-light); font-size: 0.88rem; }
+
+        /* Footer */
+        .footer { background-color: var(--primary); color: white; padding: 3.5rem 0 1.5rem; }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+        .footer-info h3, .footer-links h3 { margin-bottom: 1rem; color: var(--accent); font-size: 1.05rem; }
+        .footer-info p { margin: 0.4rem 0; font-size: 0.9rem; color: #ccc; }
+        .footer-links ul { list-style: none; }
+        .footer-links li { margin: 0.5rem 0; }
+        .footer-links a { color: #ccc; font-size: 0.9rem; }
+        .footer-links a:hover { color: white; }
+        .social-links { display: flex; gap: 1rem; margin-top: 0.8rem; }
+        .social-links a { color: #ccc; font-size: 1.3rem; }
+        .social-links a:hover { color: var(--accent); }
+        .footer-bottom { text-align: center; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.85rem; color: #999; }
+
+        @media (max-width: 900px) {
+            .restaurant-wrap, .contact-wrap { grid-template-columns: 1fr; }
+            .restaurant-img { min-height: 220px; }
+        }
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; } h2 { font-size: 1.6rem; }
+            header h1 { font-size: 2.1rem; }
+            section { padding: 3.5rem 0; }
+            .tab-btn { padding: 0.75rem 1.3rem; font-size: 0.88rem; }
+        }
+        script[type="application/ld+json"] { display: none; }
+    </style>
+</head>
+<body>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      "name": "Veneza Palace Hotel",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=80",
+      "address": { "@type": "PostalAddress", "streetAddress": "Av. Coronel Escolástico, 738", "addressLocality": "Bandeirantes", "addressRegion": "MT", "postalCode": "78010-200", "addressCountry": "BR" },
+      "geo": { "@type": "GeoCoordinates", "latitude": "-15.5989", "longitude": "-56.0949" },
+      "telephone": "+55-65-3317-6000",
+      "priceRange": "$$",
+      "amenityFeature": ["Free breakfast", "Free WiFi", "Free parking", "Fitness center", "Outdoor pool", "Restaurant", "Event space"],
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.5", "reviewCount": "120" }
+    }
+    </script>
+
+    <header>
+        <div class="container">
+            <span class="eyebrow">Cuiabá · MT</span>
+            <h1>Veneza Palace Hotel</h1>
+            <p>Conforto, localização e estrutura completa para hospedagem e eventos no coração de Cuiabá.</p>
+            <div class="btn-group">
+                <a href="https://wa.me/5565933176000" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Reservar pelo WhatsApp</a>
+                <a href="#precos" class="btn btn-secondary">Ver diárias e salões</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="features">
+        <div class="container">
+            <div class="section-head">
+                <h2>Por que escolher o Veneza Palace?</h2>
+                <p>Tudo que uma viagem de negócio ou lazer precisa, em um só lugar.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card"><i class="fas fa-mug-saucer"></i><h3>Café da Manhã Incluso</h3><p>Buffet completo de frutas, pães, frios e bebidas em todas as diárias.</p></div>
+                <div class="feature-card"><i class="fas fa-person-swimming"></i><h3>Piscina Externa</h3><p>Área de lazer com espreguiçadeiras para relaxar a qualquer hora do dia.</p></div>
+                <div class="feature-card"><i class="fas fa-dumbbell"></i><h3>Academia 24h</h3><p>Equipamentos modernos disponíveis a qualquer horário da sua estadia.</p></div>
+                <div class="feature-card"><i class="fas fa-wifi"></i><h3>Wi-Fi Ilimitado</h3><p>Conexão estável em todo o hotel, ideal para trabalho remoto.</p></div>
+                <div class="feature-card"><i class="fas fa-square-parking"></i><h3>Estacionamento Grátis</h3><p>Vaga garantida e sem custo adicional para hóspedes.</p></div>
+                <div class="feature-card"><i class="fas fa-utensils"></i><h3>Restaurante Próprio</h3><p>Buffet a partir de R$ 45/pessoa ou jantar à la carte.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing" id="precos">
+        <div class="container">
+            <div class="section-head">
+                <h2>Diárias e Salões</h2>
+                <p>Escolha entre nossos quartos ou espaços para eventos.</p>
+            </div>
+
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="quartos" onclick="showTab('quartos', this)"><i class="fas fa-bed"></i> Quartos</button>
+                <button class="tab-btn" data-tab="eventos" onclick="showTab('eventos', this)"><i class="fas fa-champagne-glasses"></i> Salões de Eventos</button>
+            </div>
+
+            <div class="tab-panel active" id="tab-quartos">
+                <div class="rooms-grid">
+                    <div class="room-card">
+                        <h3><i class="fas fa-bed"></i> Quarto Casal</h3>
+                        <p>1 cama de casal — ideal para casais ou viagens a negócio.</p>
+                        <div class="room-price">R$ 345,00 / diária</div>
+                        <div class="room-features"><span>Café da manhã</span><span>Wi-Fi grátis</span><span>Estacionamento</span></div>
+                    </div>
+                    <div class="room-card">
+                        <h3><i class="fas fa-bed"></i> Quarto Duplo Solteiro</h3>
+                        <p>2 camas de solteiro — ideal para amigos ou colegas de trabalho.</p>
+                        <div class="room-price">R$ 345,00 / diária</div>
+                        <div class="room-features"><span>Café da manhã</span><span>Wi-Fi grátis</span><span>Estacionamento</span></div>
+                    </div>
+                    <div class="room-card">
+                        <h3><i class="fas fa-bed"></i> Quarto Triplo Família</h3>
+                        <p>1 cama casal + 1 solteiro — ótimo para famílias com crianças.</p>
+                        <div class="room-price">R$ 459,00 / diária</div>
+                        <div class="room-features"><span>Café da manhã</span><span>Wi-Fi grátis</span><span>Estacionamento</span></div>
+                    </div>
+                    <div class="room-card">
+                        <h3><i class="fas fa-bed"></i> Suíte Luxo Família</h3>
+                        <p>1 cama casal + 1 solteiro + copa/cozinha, para estadias mais longas.</p>
+                        <div class="room-price">R$ 500,00 / diária</div>
+                        <div class="room-features"><span>Café da manhã</span><span>Wi-Fi grátis</span><span>Copa/cozinha</span></div>
+                    </div>
+                    <div class="room-card">
+                        <h3><i class="fas fa-bed"></i> Quarto Individual</h3>
+                        <p>1 cama de solteiro — opção econômica para quem viaja sozinho.</p>
+                        <div class="room-price">R$ 250,00 / diária</div>
+                        <div class="room-features"><span>Café da manhã</span><span>Wi-Fi grátis</span><span>Estacionamento</span></div>
+                    </div>
+                    <div class="room-card">
+                        <h3><i class="fas fa-bed"></i> Individual (Cama de Casal)</h3>
+                        <p>1 cama de casal, mesmo preço da suíte econômica, mais espaço.</p>
+                        <div class="room-price">R$ 270,00 / diária</div>
+                        <div class="room-features"><span>Café da manhã</span><span>Wi-Fi grátis</span><span>Estacionamento</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-panel" id="tab-eventos">
+                <div class="events-grid">
+                    <div class="event-card">
+                        <h3><i class="fas fa-user-group"></i> Sala Nobre</h3>
+                        <p>Reuniões executivas, entrevistas e pequenos treinamentos.</p>
+                        <div class="event-price">R$ 350,00 / diária</div>
+                        <div class="event-features"><span>Até 20 pessoas</span><span>Wi-Fi incluso</span><span>Estacionamento</span></div>
+                    </div>
+                    <div class="event-card">
+                        <h3><i class="fas fa-user-group"></i> Sala Verona</h3>
+                        <p>Workshops, apresentações e comemorações íntimas.</p>
+                        <div class="event-price">R$ 450,00 / diária</div>
+                        <div class="event-features"><span>Até 30 pessoas</span><span>Wi-Fi incluso</span><span>Estacionamento</span></div>
+                    </div>
+                    <div class="event-card">
+                        <h3><i class="fas fa-user-group"></i> Salão Cuiabá</h3>
+                        <p>Casamentos, formaturas e congressos de grande porte.</p>
+                        <div class="event-price">R$ 850,00 / diária</div>
+                        <div class="event-features"><span>Até 100 pessoas</span><span>Wi-Fi incluso</span><span>Estacionamento</span><span>Buffet sob consulta</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="restaurant">
+        <div class="container">
+            <div class="restaurant-wrap">
+                <div class="restaurant-info">
+                    <h3>Restaurante Veneza</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Café da manhã incluso em todas as diárias</li>
+                        <li><i class="fas fa-check"></i> Buffet a partir de R$ 45,00 por pessoa</li>
+                        <li><i class="fas fa-check"></i> Jantar à la carte disponível todos os dias</li>
+                        <li><i class="fas fa-check"></i> Culinária brasileira e internacional</li>
+                        <li><i class="fas fa-check"></i> Atende também não-hóspedes e eventos</li>
+                    </ul>
+                </div>
+                <div class="restaurant-img"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-head">
+                <h2>O que nossos hóspedes dizem</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"Realizamos nosso casamento aqui e foi perfeito. O buffet, a decoração, o atendimento — tudo impecável."</p>
+                    <h4>Ana e Carlos</h4>
+                    <p class="role">Casamento — 80 convidados</p>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Hotel excelente para treinamentos corporativos. Estrutura completa e equipe muito atenciosa."</p>
+                    <h4>Roberto Lima</h4>
+                    <p class="role">Gerente de RH</p>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Ficamos 4 dias em viagem de negócio. Quarto confortável, café da manhã ótimo, piscina para relaxar."</p>
+                    <h4>Fernanda Souza</h4>
+                    <p class="role">Consultora, Brasília</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contato">
+        <div class="container">
+            <div class="section-head">
+                <h2>Fale Conosco</h2>
+                <p>Tire dúvidas ou reserve diretamente com nossa equipe.</p>
+            </div>
+            <div class="contact-wrap">
+                <form class="contact-form" onsubmit="return false;">
+                    <div class="form-group">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" placeholder="Seu nome completo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefone">Telefone / WhatsApp</label>
+                        <input type="tel" id="telefone" placeholder="(65) 90000-0000" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="interesse">Interesse</label>
+                        <select id="interesse">
+                            <option>Hospedagem</option>
+                            <option>Evento / Salão</option>
+                            <option>Restaurante</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" placeholder="Datas, número de pessoas, dúvidas..."></textarea>
+                    </div>
+                    <a href="https://wa.me/5565933176000" class="btn btn-whatsapp" style="width:100%; justify-content:center;"><i class="fab fa-whatsapp"></i> Enviar pelo WhatsApp</a>
+                    <p class="form-note">Respondemos em até 30 minutos em horário comercial.</p>
+                </form>
+                <div class="contact-direct">
+                    <div class="item"><i class="fas fa-location-dot"></i><div><strong>Endereço</strong><span>Av. Coronel Escolástico, 738 — Bandeirantes, Cuiabá/MT</span></div></div>
+                    <div class="item"><i class="fas fa-phone"></i><div><strong>Telefone</strong><span>(65) 3317-6000</span></div></div>
+                    <div class="item"><i class="fab fa-whatsapp"></i><div><strong>WhatsApp</strong><span>(65) 93317-6000</span></div></div>
+                    <div class="item"><i class="fas fa-clock"></i><div><strong>Recepção</strong><span>Atendimento 24 horas</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Veneza Palace Hotel</h3>
+                    <p>Av. Coronel Escolástico, 738</p>
+                    <p>Bandeirantes, Cuiabá — MT, 78010-200</p>
+                    <p>(65) 3317-6000</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Navegação</h3>
+                    <ul>
+                        <li><a href="#precos">Quartos e Salões</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Redes Sociais</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="https://wa.me/5565933176000"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Veneza Palace Hotel. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showTab(tab, btn) {
+            document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById('tab-' + tab).classList.add('active');
+            btn.classList.add('active');
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Veneza Palace Hotel - Hospedagem, Eventos e Restaurante em Cuiabá</title>
+  <meta name="description" content="Hotel Veneza Palace em Cuiabá: hospedagem com café da manhã incluso, piscina, academia e salas para eventos de 10 a 100 pessoas. Solicite seu orçamento pelo WhatsApp ou formulário." />
+  <meta name="keywords" content="hotel em Cuiabá, hotel Cuiabá, hotel com piscina Cuiabá, hotel para eventos Cuiabá, hotel próximo ao centro Cuiabá, restaurante para eventos Cuiabá, salas para eventos Cuiabá, hotel para empresas Cuiabá" />
+  <!-- Fontes -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    /* Reset e variáveis baseadas no Green Rest Hotel */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    :root {
+      --primary: #4A5D40;      /* Verde musgo suave - principal */
+      --secondary: #8B7355;    /* Marrom terroso - destaque */
+      --accent: #D4C8B0;       // Bege natural cremoso - fundo de cards, hover
+      --light: #F8F6F3;        /* Branco quase bege - fundo geral */
+      --dark: #3E3830;         /* Marrom quase preto - texto principal */
+      --gray-light: #E8E2D6;   /* Bege muito claro - borders, inputs */
+      --gray-dark: #6D6558;    /* Cinza quente - texto secundário */
+      --success: #6B8E23;      /* Oliva suave - check, sucesso */
+      --white: #ffffff;
+      --shadow: 0 4px 8px rgba(0,0,0,0.05);
+      --radius: 10px;
+      --transition: 0.3s ease;
+      --font-heading: 'Playfair Display', serif;
+      --font-body: 'Lato', sans-serif;
+    }
+    body {
+      font-family: var(--font-body);
+      line-height: 1.7;
+      color: var(--dark);
+      background-color: var(--light);
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      color: var(--primary);
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+    h1 { font-size: 2.8rem; letter-spacing: -0.5px; }
+    h2 { font-size: 2.2rem; }
+    h3 { font-size: 1.6rem; }
+    p { margin-bottom: 1.5rem; color: var(--gray-dark); }
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      transition: var(--transition);
+      font-weight: 500;
+    }
+    a:hover {
+      color: var(--secondary);
+      text-decoration: underline;
+    }
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    /* Header */
+    header {
+      background: var(--primary);
+      color: var(--white);
+      padding: 3.5rem 0 2.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%234A5D40"/><path d="M10,10 Q50,40 90,10 T170,10" stroke="%23D4C8B0" stroke-width="1" fill="none" opacity="0.3"/></svg>) repeat;
+      opacity: 0.08;
+      pointer-events: none;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+      position: relative;
+      z-index: 2;
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      max-width: 700px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+      font-family: var(--font-body);
+    }
+    /* Hero CTA */
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+      position: relative;
+      z-index: 2;
+    }
+    .btn {
+      display: inline-block;
+      padding: 1rem 2.2rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border-radius: var(--radius);
+      text-align: center;
+      cursor: pointer;
+      transition: var(--transition);
+      border: none;
+      font-family: var(--font-body);
+      letter-spacing: 0.3px;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--white);
+    }
+    .btn-primary:hover {
+      background: var(--secondary);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid var(--white);
+    }
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.08);
+      border-color: var(--white);
+      transform: translateY(-2px);
+    }
+    .btn-whatsapp {
+      background: #25D366;
+      color: var(--white);
+    }
+    .btn-whatsapp:hover {
+      background: #20B957;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+    .whatsapp-icon {
+      margin-right: 0.5rem;
+      font-size: 1.2rem;
+    }
+    /* Seções */
+    section {
+      padding: 5rem 0;
+      position: relative;
+    }
+    section:nth-child(even) {
+      background-color: var(--white);
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 3.5rem;
+      position: relative;
+    }
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: var(--primary);
+      margin: 0.8rem auto 0;
+      border-radius: 2px;
+    }
+    .content-grid {
+      display: grid;
+      gap: 2.5rem;
+      margin-top: 2rem;
+    }
+    @media (min-width: 768px) {
+      .content-grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .content-grid-3 { grid-template-columns: repeat(3, 1fr); }
+      .content-grid-4 { grid-template-columns: repeat(4, 1fr); }
+    }
+    /* Cards */
+    .card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 2.5rem;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--gray-light);
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px -2px rgba(0,0,0,0.08);
+      border-color: var(--accent);
+    }
+    .card-icon {
+      font-size: 2.8rem;
+      margin-bottom: 1.8rem;
+      color: var(--primary);
+      display: block;
+      text-align: center;
+      opacity: 0.9;
+    }
+    .card h3 {
+      margin-bottom: 1.2rem;
+      text-align: center;
+      color: var(--primary);
+    }
+    .card ul {
+      list-style: none;
+      margin-top: 1rem;
+    }
+    .card li {
+      padding: 0.4rem 0;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.95rem;
+      color: var(--gray-dark);
+    }
+    .card li::before {
+      content: "✓";
+      color: var(--success);
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+    /* Quartos */
+    .room-type {
+      border: 1px solid var(--gray-light);
+      border-radius: var(--radius);
+      padding: 1.8rem;
+      margin-bottom: 1.5rem;
+      background: var(--white);
+      transition: var(--transition);
+    }
+    .room-type:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .room-type h3 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1.3rem;
+    }
+    .room-type .price {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1.3rem;
+      background: var(--accent);
+      padding: 0.4rem 0.9rem;
+      border-radius: 6px;
+    }
+    /* Salas de eventos */
+    .event-room {
+      border: 1px solid var(--gray-light);
+      border-radius: var(--radius);
+      padding: 1.8rem;
+      margin-bottom: 1.5rem;
+      background: var(--white);
+      transition: var(--transition);
+    }
+    .event-room:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .event-room h3 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1.3rem;
+    }
+    .event-room .capacity,
+    .event-room .price {
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--gray-light);
+      padding: 0.4rem
